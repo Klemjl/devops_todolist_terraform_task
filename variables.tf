@@ -1,7 +1,7 @@
 variable "location" {
   description = "Azure region"
   type        = string
-  default     = "westus2"
+  default     = "denmarkeast"
 }
 
 variable "resource_group_name" {
